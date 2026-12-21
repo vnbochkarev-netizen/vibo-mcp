@@ -84,3 +84,7 @@ python3 tests/smoke.py    # 20 checks over the real stdio protocol
 ## Integrations
 
 - **cc-connect** (bridge agent CLIs to messengers): [docs/cc-connect.md](docs/cc-connect.md)
+
+## License
+
+MIT — see [LICENSE](LICENSE).
