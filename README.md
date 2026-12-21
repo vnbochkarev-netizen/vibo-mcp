@@ -1,5 +1,7 @@
 # ViBo MCP Server
 
+<a href="https://serverdex.io/server/io-github-vnbochkarev-netizen-vibo-mcp?utm_source=badge"><img src="https://serverdex.io/brand/badge.svg" alt="ViBo Memory — listed on Serverdex" width="123" height="40" loading="lazy"></a>
+
 **Local-first memory for AI agents.** Facts live on your machine in one JSON file,
 each one chained to the previous by hash, so you can prove later where a fact came
 from and that nobody edited it. Works with any MCP client: Claude Desktop, Claude Code,
